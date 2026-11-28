@@ -1,0 +1,166 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B00000000000000000000001 /* PulseLocalApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000001 /* PulseLocalApp.swift */; };
+		B00000000000000000000002 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000002 /* RootView.swift */; };
+		B00000000000000000000003 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000003 /* Models.swift */; };
+		B00000000000000000000004 /* SafetyGuidance.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000004 /* SafetyGuidance.swift */; };
+		B00000000000000000000005 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000005 /* Theme.swift */; };
+		B00000000000000000000006 /* LocationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000006 /* LocationService.swift */; };
+		B00000000000000000000007 /* OutbreakService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000007 /* OutbreakService.swift */; };
+		B00000000000000000000008 /* PlacesService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000008 /* PlacesService.swift */; };
+		B00000000000000000000009 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000009 /* NotificationService.swift */; };
+		B0000000000000000000000A /* DashboardModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000000A /* DashboardModel.swift */; };
+		B0000000000000000000000B /* LaunchOnboardingViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000000B /* LaunchOnboardingViews.swift */; };
+		B0000000000000000000000C /* SharedComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000000C /* SharedComponents.swift */; };
+		B0000000000000000000000D /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000000D /* DashboardView.swift */; };
+		B0000000000000000000000E /* AlertsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000000E /* AlertsView.swift */; };
+		B0000000000000000000000F /* NearbyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000000F /* NearbyView.swift */; };
+		B00000000000000000000010 /* SafetyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000010 /* SafetyView.swift */; };
+		B00000000000000000000011 /* AppShellView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000011 /* AppShellView.swift */; };
+		B00000000000000000000012 /* AppPreviews.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000012 /* AppPreviews.swift */; };
+		B00000000000000000000013 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000013 /* Assets.xcassets */; };
+		B00000000000000000000014 /* PulseLocalTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000014 /* PulseLocalTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C00000000000000000000001 = {
+			isa = PBXContainerItemProxy;
+			containerPortal = P00000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = T00000000000000000000001;
+			remoteInfo = PulseLocal;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		F00000000000000000000001 /* PulseLocalApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PulseLocalApp.swift; sourceTree = "<group>"; };
+		F00000000000000000000002 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		F00000000000000000000003 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		F00000000000000000000004 /* SafetyGuidance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafetyGuidance.swift; sourceTree = "<group>"; };
+		F00000000000000000000005 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		F00000000000000000000006 /* LocationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationService.swift; sourceTree = "<group>"; };
+		F00000000000000000000007 /* OutbreakService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutbreakService.swift; sourceTree = "<group>"; };
+		F00000000000000000000008 /* PlacesService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlacesService.swift; sourceTree = "<group>"; };
+		F00000000000000000000009 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		F0000000000000000000000A /* DashboardModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardModel.swift; sourceTree = "<group>"; };
+		F0000000000000000000000B /* LaunchOnboardingViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchOnboardingViews.swift; sourceTree = "<group>"; };
+		F0000000000000000000000C /* SharedComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedComponents.swift; sourceTree = "<group>"; };
+		F0000000000000000000000D /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		F0000000000000000000000E /* AlertsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertsView.swift; sourceTree = "<group>"; };
+		F0000000000000000000000F /* NearbyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NearbyView.swift; sourceTree = "<group>"; };
+		F00000000000000000000010 /* SafetyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafetyView.swift; sourceTree = "<group>"; };
+		F00000000000000000000011 /* AppShellView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppShellView.swift; sourceTree = "<group>"; };
+		F00000000000000000000012 /* AppPreviews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppPreviews.swift; sourceTree = "<group>"; };
+		F00000000000000000000013 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F00000000000000000000014 /* PulseLocalTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PulseLocalTests.swift; sourceTree = "<group>"; };
+		F00000000000000000000015 /* PulseLocal.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PulseLocal.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F00000000000000000000016 /* PulseLocalTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PulseLocalTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E00000000000000000000001 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		E00000000000000000000002 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		G00000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				G00000000000000000000002 /* PulseLocal */,
+				G0000000000000000000000A /* PulseLocalTests */,
+				G0000000000000000000000B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		G00000000000000000000002 /* PulseLocal */ = {isa = PBXGroup; path = PulseLocal; sourceTree = "<group>"; children = (G00000000000000000000003, G00000000000000000000004, G00000000000000000000005, G00000000000000000000006, G00000000000000000000007, G00000000000000000000008, G0000000000000000000000C); };
+		G00000000000000000000003 /* App */ = {isa = PBXGroup; path = App; sourceTree = "<group>"; children = (F00000000000000000000001, F00000000000000000000002); };
+		G00000000000000000000004 /* Models */ = {isa = PBXGroup; path = Models; sourceTree = "<group>"; children = (F00000000000000000000003); };
+		G00000000000000000000005 /* Services */ = {isa = PBXGroup; path = Services; sourceTree = "<group>"; children = (F00000000000000000000006, F00000000000000000000007, F00000000000000000000008, F00000000000000000000009); };
+		G00000000000000000000006 /* ViewModels */ = {isa = PBXGroup; path = ViewModels; sourceTree = "<group>"; children = (F0000000000000000000000A); };
+		G00000000000000000000007 /* Views */ = {isa = PBXGroup; path = Views; sourceTree = "<group>"; children = (F00000000000000000000011, F0000000000000000000000B, F0000000000000000000000D, F0000000000000000000000E, F0000000000000000000000F, F00000000000000000000010, F00000000000000000000012, G00000000000000000000009); };
+		G00000000000000000000008 /* Utilities */ = {isa = PBXGroup; path = Utilities; sourceTree = "<group>"; children = (F00000000000000000000004, F00000000000000000000005); };
+		G00000000000000000000009 /* Components */ = {isa = PBXGroup; path = Components; sourceTree = "<group>"; children = (F0000000000000000000000C); };
+		G0000000000000000000000A /* PulseLocalTests */ = {isa = PBXGroup; path = PulseLocalTests; sourceTree = "<group>"; children = (F00000000000000000000014); };
+		G0000000000000000000000B /* Products */ = {isa = PBXGroup; name = Products; sourceTree = "<group>"; children = (F00000000000000000000015, F00000000000000000000016); };
+		G0000000000000000000000C /* Resources */ = {isa = PBXGroup; path = Resources; sourceTree = "<group>"; children = (F00000000000000000000013); };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		T00000000000000000000001 /* PulseLocal */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = L00000000000000000000002;
+			buildPhases = (S00000000000000000000001, E00000000000000000000001, R00000000000000000000001);
+			buildRules = ();
+			dependencies = ();
+			name = PulseLocal;
+			productName = PulseLocal;
+			productReference = F00000000000000000000015;
+			productType = "com.apple.product-type.application";
+		};
+		T00000000000000000000002 /* PulseLocalTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = L00000000000000000000003;
+			buildPhases = (S00000000000000000000002, E00000000000000000000002, R00000000000000000000002);
+			buildRules = ();
+			dependencies = (D00000000000000000000001);
+			name = PulseLocalTests;
+			productName = PulseLocalTests;
+			productReference = F00000000000000000000016;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		P00000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {BuildIndependentTargetsInParallel = 1; LastSwiftUpdateCheck = 2640; LastUpgradeCheck = 2640; TargetAttributes = {T00000000000000000000001 = {CreatedOnToolsVersion = 26.4;}; T00000000000000000000002 = {CreatedOnToolsVersion = 26.4; TestTargetID = T00000000000000000000001;};};};
+			buildConfigurationList = L00000000000000000000001;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base);
+			mainGroup = G00000000000000000000001;
+			productRefGroup = G0000000000000000000000B;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (T00000000000000000000001, T00000000000000000000002);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		R00000000000000000000001 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		R00000000000000000000002 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		S00000000000000000000001 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (B00000000000000000000001, B00000000000000000000002, B00000000000000000000003, B00000000000000000000004, B00000000000000000000005, B00000000000000000000006, B00000000000000000000007, B00000000000000000000008, B00000000000000000000009, B0000000000000000000000A, B0000000000000000000000B, B0000000000000000000000C, B0000000000000000000000D, B0000000000000000000000E, B0000000000000000000000F, B00000000000000000000010, B00000000000000000000011, B00000000000000000000012); runOnlyForDeploymentPostprocessing = 0; };
+		S00000000000000000000002 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (B00000000000000000000014); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D00000000000000000000001 = {isa = PBXTargetDependency; target = T00000000000000000000001; targetProxy = C00000000000000000000001; };
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		X00000000000000000000001 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; COPY_PHASE_STRIP = NO; DEBUG_INFORMATION_FORMAT = dwarf; ENABLE_TESTABILITY = YES; GCC_C_LANGUAGE_STANDARD = gnu17; GCC_OPTIMIZATION_LEVEL = 0; MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE; ONLY_ACTIVE_ARCH = YES; SDKROOT = iphoneos; SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)"; SWIFT_OPTIMIZATION_LEVEL = "-Onone";}; name = Debug; };
+		X00000000000000000000002 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; COPY_PHASE_STRIP = NO; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; ENABLE_NS_ASSERTIONS = NO; GCC_C_LANGUAGE_STANDARD = gnu17; MTL_ENABLE_DEBUG_INFO = NO; SDKROOT = iphoneos; SWIFT_COMPILATION_MODE = wholemodule; SWIFT_OPTIMIZATION_LEVEL = "-O"; VALIDATE_PRODUCT = YES;}; name = Release; };
+		X00000000000000000000003 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; ENABLE_PREVIEWS = YES; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = PulseLocal; INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "PulseLocal uses your approximate location while the app is open to match official health notices and find nearby care."; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"; INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"; IPHONEOS_DEPLOYMENT_TARGET = 18.0; MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = com.example.PulseLocal; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2";}; name = Debug; };
+		X00000000000000000000004 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = PulseLocal; INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "PulseLocal uses your approximate location while the app is open to match official health notices and find nearby care."; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"; INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"; IPHONEOS_DEPLOYMENT_TARGET = 18.0; MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = com.example.PulseLocal; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2";}; name = Release; };
+		X00000000000000000000005 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {BUNDLE_LOADER = "$(TEST_HOST)"; CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; IPHONEOS_DEPLOYMENT_TARGET = 18.0; PRODUCT_BUNDLE_IDENTIFIER = com.example.PulseLocalTests; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PulseLocal.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PulseLocal";}; name = Debug; };
+		X00000000000000000000006 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {BUNDLE_LOADER = "$(TEST_HOST)"; CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; IPHONEOS_DEPLOYMENT_TARGET = 18.0; PRODUCT_BUNDLE_IDENTIFIER = com.example.PulseLocalTests; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PulseLocal.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PulseLocal";}; name = Release; };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		L00000000000000000000001 = {isa = XCConfigurationList; buildConfigurations = (X00000000000000000000001, X00000000000000000000002); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		L00000000000000000000002 = {isa = XCConfigurationList; buildConfigurations = (X00000000000000000000003, X00000000000000000000004); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		L00000000000000000000003 = {isa = XCConfigurationList; buildConfigurations = (X00000000000000000000005, X00000000000000000000006); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = P00000000000000000000001 /* Project object */;
+}
